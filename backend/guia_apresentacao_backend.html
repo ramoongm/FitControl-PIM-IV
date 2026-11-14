@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Apresentação - Conceitos e Negócio - FitControl</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #111827;
+            --card-border: #1f2937;
+            --text-primary: #f9fafb;
+            --text-secondary: #9ca3af;
+            --accent-purple: #8b5cf6;
+            --accent-blue: #3b82f6;
+            --accent-gradient: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%);
+            --accent-green: #10b981;
+            --highlight: #f59e0b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 3rem 2rem;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent-gradient);
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0.5rem auto 0 auto;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            background: rgba(139, 92, 246, 0.15);
+            color: #a78bfa;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.7rem;
+            font-weight: 700;
+            margin: 2.5rem 0 1.2rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--card-border);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 1.7rem;
+            background: var(--accent-gradient);
+            border-radius: 4px;
+        }
+
+        h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin: 1.5rem 0 0.8rem 0;
+            color: var(--accent-blue);
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        strong {
+            color: #fff;
+        }
+
+        ul, ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 0.6rem;
+            font-size: 1.05rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-title {
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.15rem;
+        }
+
+        /* Analogy Box */
+        .analogy-box {
+            background: rgba(59, 130, 246, 0.05);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .analogy-box h4 {
+            color: var(--accent-blue);
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .analogy-item {
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+        }
+
+        .analogy-role {
+            font-weight: bold;
+            color: #fff;
+            background: rgba(255,255,255,0.08);
+            padding: 0.1rem 0.4rem;
+            border-radius: 4px;
+            margin-right: 0.5rem;
+        }
+
+        /* Q&A Styles */
+        .qa-item {
+            border-left: 4px solid var(--accent-purple);
+            background: rgba(139, 92, 246, 0.02);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-top: 1px solid var(--card-border);
+            border-right: 1px solid var(--card-border);
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .question {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #fff;
+            margin-bottom: 0.75rem;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .question-number {
+            color: var(--accent-purple);
+        }
+
+        .answer {
+            color: var(--text-secondary);
+            border-left: 2px solid rgba(255, 255, 255, 0.1);
+            padding-left: 1rem;
+        }
+
+        .tip-box {
+            background: rgba(245, 158, 11, 0.08);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin: 2.5rem 0;
+        }
+
+        .tip-box h4 {
+            color: var(--highlight);
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 5rem;
+            padding: 2rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--card-border);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="badge">Projeto Integrado Multidisciplinar (PIM)</span>
+        <h1>Guia Conceitual do Back-End</h1>
+        <p>Sistema FitControl — Como o sistema funciona de forma simples e intuitiva</p>
+    </header>
+
+    <section id="introducao">
+        <h2>1. Como o Sistema foi Pensado?</h2>
+        <p>O <strong>FitControl</strong> foi planejado para resolver um problema comum em academias: a desorganização de dados (alunos, treinos, pagamentos e presenças). Muitas academias usam planilhas ou papel, o que gera perda de informações e falta de controle financeiro.</p>
+        <p>Para construir a solução, pensamos em um sistema <strong>desacoplado</strong>. Ou seja, a interface visual (as telas que o usuário mexe) e as regras que fazem o sistema funcionar por trás (banco de dados, cálculos e permissões) são totalmente separadas. Se precisarmos mudar o design visual das telas do front-end amanhã, o back-end em C# continua funcionando sem precisar mexer em uma linha de código sequer.</p>
+    </section>
+
+    <h2>2. A Integração (Como as partes conversam)</h2>
+    <p>Para explicar como o Front-End, o Back-End e o Banco de Dados se comunicam, imagine o funcionamento de um <strong>Restaurante</strong>:</p>
+
+    <div class="analogy-box">
+        <h4>🍽️ A Analogia do Restaurante</h4>
+        <div class="analogy-item">
+            <span class="analogy-role">Cliente / Cardápio (Front-End)</span> 
+            É a parte visual (HTML, CSS e JavaScript). É a mesa onde o usuário senta e escolhe o que quer fazer (ex: ver a ficha de treino). Ele não vai até a cozinha pegar a comida; ele olha para o cardápio.
+        </div>
+        <div class="analogy-item">
+            <span class="analogy-role">Garçom (API REST)</span> 
+            É o meio de comunicação. Quando o usuário clica em "Ver Treino", o Front-End faz um pedido ao **Garçom (API REST)**. A API pega esse pedido e o leva para a cozinha.
+        </div>
+        <div class="analogy-item">
+            <span class="analogy-role">Cozinheiro (Back-End / C#)</span> 
+            É quem recebe o pedido e aplica as receitas. Ele sabe preparar a comida seguindo as regras (ex: "Verificar se o aluno pagou a mensalidade antes de liberar o treino").
+        </div>
+        <div class="analogy-item">
+            <span class="analogy-role">Ajudante (Entity Framework - ORM)</span> 
+            O cozinheiro não vai até a despensa buscar os ingredientes diretamente nas caixas. Ele pede para o **Ajudante (EF Core)**. O ajudante traduz a linguagem do cozinheiro (C#) para a linguagem da despensa (SQL) de forma transparente.
+        </div>
+        <div class="analogy-item">
+            <span class="analogy-role">Despensa (Banco de Dados SQL Server)</span> 
+            É o local onde guardamos tudo com segurança (tabelas de Alunos, Treinos, Pagamentos).
+        </div>
+    </div>
+
+    <h3>O que é uma API REST?</h3>
+    <p>Uma <strong>API REST</strong> é um padrão de comunicação que usa a internet (protocolo HTTP) para permitir que sistemas diferentes conversem. No nosso caso, o Front-End envia requisições padronizadas:</p>
+    <ul>
+        <li><strong>GET</strong>: "Garçom, me traga os dados dos alunos."</li>
+        <li><strong>POST</strong>: "Garçom, cadastre este novo aluno que preenchi no formulário."</li>
+        <li><strong>PUT</strong>: "Garçom, atualize os dados deste plano."</li>
+        <li><strong>DELETE</strong>: "Garçom, remova este treino."</li>
+    </ul>
+
+    <h2>3. O SOLID Explicado de Forma Simples</h2>
+    <p>O <strong>SOLID</strong> é um conjunto de 5 boas práticas de programação. No FitControl, focamos fortemente em duas delas para organizar o código:</p>
+
+    <div class="card">
+        <div class="card-title">
+            <span style="color:var(--accent-purple)">S</span> - Responsabilidade Única (Single Responsibility)
+        </div>
+        <p><strong>Conceito:</strong> Cada classe deve fazer apenas uma coisa e fazê-la muito bem.</p>
+        <p><strong>No projeto:</strong> Nós dividimos o sistema em especialistas. Temos um arquivo que apenas cuida de receber os cliques do usuário (Controller), outro que apenas cuida de validar as regras de negócio (Service) e um terceiro que apenas cuida de salvar no banco de dados (Repository). Ninguém faz o trabalho do outro.</p>
+    </div>
+
+    <div class="card">
+        <div class="card-title">
+            <span style="color:var(--accent-purple)">D</span> - Inversão de Dependência (Dependency Inversion)
+        </div>
+        <p><strong>Conceito:</strong> As classes devem depender de "contratos" (Interfaces) e não de classes físicas.</p>
+        <p><strong>No projeto:</strong> A nossa classe de serviço não chama diretamente o banco de dados. Ela chama uma "Interface" (um contrato do que deve ser feito). Isso significa que se amanhã decidirmos mudar a forma como salvamos os dados, basta criarmos outra classe que siga o mesmo contrato. O resto do sistema nem vai perceber a mudança.</p>
+    </div>
+
+    <h2>4. Segurança e Controle de Acesso</h2>
+    <p>A segurança do sistema é feita em dois níveis principais:</p>
+    
+    <h3>A. O Guarda de Trânsito da API (CORS)</h3>
+    <p>Como o Front-End e o Back-End rodam em locais diferentes, por padrão a internet bloqueia essa conversa por segurança. Nós ativamos o **CORS (Cross-Origin Resource Sharing)**, que funciona como um guarda de trânsito que avisa à API: <em>"Pode confiar nesse endereço do Front-End, ele tem permissão para pedir dados daqui"</em>.</p>
+
+    <h3>B. Perfis de Usuário (Controle de Acesso)</h3>
+    <p>O sistema foi pensado com **três perfis**: **Aluno**, **Professor** e **Admin**. A lógica do sistema garante que um Aluno consiga apenas ver os seus treinos e mensalidades, enquanto o Professor pode registrar presença e prescrever treinos, e o Admin gerencia todo o sistema.</p>
+
+    <h2>5. Perguntas da Banca (Foco Conceitual)</h2>
+
+    <div class="qa-item">
+        <div class="question">
+            <span class="question-number">Q1.</span> O que é o Entity Framework e por que vocês usaram?
+        </div>
+        <div class="answer">
+            <p>"O Entity Framework Core é uma ferramenta (ORM) que nos ajuda a conectar o C# ao banco de dados SQL Server. Em vez de escrevermos códigos de banco (SQL) gigantescos e difíceis de ler misturados no código C#, nós programamos em C# normal (orientado a objetos), e o Entity Framework traduz isso e salva no banco de dados automaticamente. Isso agiliza muito o desenvolvimento e evita erros de digitação."</p>
+        </div>
+    </div>
+
+    <div class="qa-item">
+        <div class="question">
+            <span class="question-number">Q2.</span> Por que vocês separaram em "Controller", "Service" e "Repository"?
+        </div>
+        <div class="answer">
+            <p>"Para organizar o projeto e facilitar a manutenção. Se o sistema der um erro no banco de dados, sabemos exatamente que o problema está na camada de **Repository**. Se for uma regra que falhou (como aceitar um aluno sem CPF), o erro está em **Service**. Se for uma rota que não está abrindo, está na **Controller**. Isso torna o sistema muito mais profissional e fácil de corrigir."</p>
+        </div>
+    </div>
+
+    <div class="qa-item">
+        <div class="question">
+            <span class="question-number">Q3.</span> O que foi mais difícil na integração do Front-End com o Back-End?
+        </div>
+        <div class="answer">
+            <p>"O maior desafio inicial foi garantir que a comunicação de rede (CORS) e a conversão dos dados estivessem corretas. O front-end envia formulários de texto em formato JSON pela internet, e o back-end em C# precisa ler isso, transformar em objetos C#, validar as regras e só depois salvar. Ajustar essas engrenagens para que conversassem de forma fluida foi um ótimo aprendizado de integração de sistemas."</p>
+        </div>
+    </div>
+
+    <div class="tip-box">
+        <h4>💡 Dica de Apresentação</h4>
+        <p>Evite ler linhas de código para os professores. Em vez disso, explique o <strong>conceito</strong> por trás do projeto. Use a analogia do restaurante se for falar sobre como o front-end e o back-end se comunicam. Professores valorizam muito quando o aluno sabe explicar <strong>como o sistema resolve o problema do cliente</strong> e a lógica por trás das decisões.</p>
+    </div>
+
+    <footer>
+        <p>FitControl — Desenvolvido para o Projeto Integrado Multidisciplinar (PIM)</p>
+    </footer>
+</div>
+
+</body>
+</html>
