@@ -1,4 +1,4 @@
-﻿function garantirPlanosPadrao() {
+﻿﻿function garantirPlanosPadrao() {
   const planos = JSON.parse(localStorage.getItem("planos")) || [];
   if (planos.length > 0) return planos;
 
@@ -25,12 +25,12 @@ function formatarDataBR(dataISO) {
 
 function nomeAlunoPorId(idAluno) {
   const alunos = JSON.parse(localStorage.getItem("alunos")) || [];
-  return alunos.find(aluno => String(aluno.idAluno) === String(idAluno))?.nome || "Aluno nÃ£o encontrado";
+  return alunos.find(aluno => String(aluno.idAluno) === String(idAluno))?.nome || "Aluno não encontrado";
 }
 
 function nomeProfessorPorId(idProfessor) {
   const professores = JSON.parse(localStorage.getItem("professores")) || [];
-  return professores.find(prof => String(prof.idProfessor) === String(idProfessor))?.nome || "Professor nÃ£o encontrado";
+  return professores.find(prof => String(prof.idProfessor) === String(idProfessor))?.nome || "Professor não encontrado";
 }
 
 function planoPorId(idPlano) {

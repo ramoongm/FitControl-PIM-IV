@@ -1,4 +1,4 @@
-﻿
+﻿﻿
 
 const openMenu = document.getElementById("openMenu");
 const closeMenu = document.getElementById("closeMenu");
@@ -12,7 +12,7 @@ if (closeMenu) closeMenu.addEventListener("click", () => sidebar.classList.remov
 
 function carregarSelectMatriculas() {
   const matriculas = JSON.parse(localStorage.getItem("matriculas")) || [];
-  matriculaSelect.innerHTML = `<option value="">Selecione a matrÃ­cula</option>`;
+  matriculaSelect.innerHTML = `<option value="">Selecione a matrícula</option>`;
 
   matriculas.forEach(matricula => {
     const plano = planoPorId(matricula.idPlano);

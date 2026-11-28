@@ -1,4 +1,4 @@
-﻿
+﻿﻿
 
 const formAluno = document.getElementById("formAluno");
 const listaAlunos = document.getElementById("listaAlunos");
@@ -25,14 +25,14 @@ async function carregarAlunos() {
     listaAlunos.innerHTML = alunos.map(aluno => `
       <tr>
         <td>${aluno.nome}</td>
-        <td>${aluno.email}</td>
-        <td>${aluno.telefone}</td>
+        <td>${aluno.usuario?.email || aluno.email || '-'}</td>
+        <td>${aluno.telefone || '-'}</td>
         <td>${aluno.cpf}</td>
       </tr>
     `).join("");
   } catch (error) {
     console.error("Erro ao carregar alunos:", error);
-    listaAlunos.innerHTML = `<tr><td colspan="4">Erro ao carregar os dados da API. Verifique se o backend estÃ¡ rodando.</td></tr>`;
+    listaAlunos.innerHTML = `<tr><td colspan="4">Erro ao carregar os dados da API. Verifique se o backend está rodando.</td></tr>`;
   }
 }
 
@@ -47,12 +47,12 @@ if (formAluno) {
     const dataNascimento = document.getElementById("dataNascimento").value;
 
     if (!nome || !cpf || !email || !telefone || !dataNascimento) {
-      alert("Preencha todos os campos obrigatÃ³rios.");
+      alert("Preencha todos os campos obrigatórios.");
       return;
     }
 
     const novoAluno = {
-      usuarioId: 1, // Mockando ID do usuÃ¡rio para o exemplo
+      usuarioId: 1, // Mockando ID do usuário para o exemplo
       nome,
       cpf,
       telefone,
@@ -70,7 +70,7 @@ if (formAluno) {
 
       if (!response.ok) throw new Error("Erro ao salvar aluno");
 
-      alert("Aluno cadastrado com sucesso! Agora faÃ§a a matrÃ­cula do aluno na tela MatrÃ­culas.");
+      alert("Aluno cadastrado com sucesso! Agora faça a matrícula do aluno na tela Matrículas.");
       formAluno.reset();
       carregarAlunos();
     } catch (error) {

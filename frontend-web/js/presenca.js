@@ -1,4 +1,4 @@
-﻿// ðŸ”’ trava de acesso (ADMIN)
+﻿﻿// ðŸ”’ trava de acesso (ADMIN)
 
 
 const formPresenca = document.getElementById("formPresenca");
@@ -55,7 +55,7 @@ function carregarPresencas() {
   if (presencas.length === 0) {
     listaPresencas.innerHTML = `
       <tr>
-        <td colspan="4">Nenhuma presenÃ§a registrada.</td>
+        <td colspan="4">Nenhuma presença registrada.</td>
       </tr>
     `;
     if (presentesHoje) presentesHoje.textContent = "0";
@@ -123,7 +123,7 @@ if (formPresenca) {
     presencas.unshift(novaPresenca);
     localStorage.setItem("presencas", JSON.stringify(presencas));
 
-    alert("PresenÃ§a registrada com sucesso!");
+    alert("Presença registrada com sucesso!");
     formPresenca.reset();
     carregarPresencas();
   });

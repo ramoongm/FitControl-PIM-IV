@@ -1,4 +1,4 @@
-﻿
+﻿﻿
 
 const openMenu = document.getElementById("openMenu");
 const closeMenu = document.getElementById("closeMenu");
@@ -46,7 +46,7 @@ if (matriculasCtx) {
     data: {
       labels: ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun"],
       datasets: [{
-        label: "MatrÃ­culas",
+        label: "Matrículas",
         data: [180, 195, 210, 225, 248, 265],
 
         borderWidth: 3,

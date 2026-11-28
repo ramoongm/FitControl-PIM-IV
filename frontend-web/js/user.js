@@ -1,4 +1,4 @@
-﻿document.addEventListener("DOMContentLoaded", function () {
+﻿﻿document.addEventListener("DOMContentLoaded", function () {
   const userMenu = document.getElementById("userMenu");
   const dropdown = document.getElementById("dropdownMenu");
   const logoutBtn = document.getElementById("logout");

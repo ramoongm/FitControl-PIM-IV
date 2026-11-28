@@ -1,4 +1,4 @@
-﻿
+﻿﻿
 
 const openMenu = document.getElementById("openMenu");
 const closeMenu = document.getElementById("closeMenu");
@@ -29,7 +29,7 @@ if (aluno) {
 
   if (matriculaAtiva) {
     const plano = planoPorId(matriculaAtiva.idPlano);
-    planoAtual.textContent = plano?.nome || "Plano nÃ£o encontrado";
+    planoAtual.textContent = plano?.nome || "Plano não encontrado";
     valorPlano.textContent = plano ? formatarMoeda(plano.valor) : "-";
 
     tabelaPlano.innerHTML = `
@@ -41,9 +41,9 @@ if (aluno) {
       </tr>
     `;
   } else {
-    planoAtual.textContent = "Sem matrÃ­cula";
+    planoAtual.textContent = "Sem matrícula";
     valorPlano.textContent = "-";
-    tabelaPlano.innerHTML = `<tr><td colspan="4">Nenhuma matrÃ­cula ativa encontrada.</td></tr>`;
+    tabelaPlano.innerHTML = `<tr><td colspan="4">Nenhuma matrícula ativa encontrada.</td></tr>`;
   }
 }
 

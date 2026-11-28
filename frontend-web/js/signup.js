@@ -1,4 +1,4 @@
-﻿const signupForm = document.getElementById("signupForm");
+﻿﻿const signupForm = document.getElementById("signupForm");
 
 if (signupForm) {
   signupForm.addEventListener("submit", function(event) {
@@ -17,7 +17,7 @@ if (signupForm) {
     }
 
     if (senha !== confirmarSenha) {
-      alert("As senhas nÃ£o coincidem.");
+      alert("As senhas não coincidem.");
       return;
     }
 
@@ -25,7 +25,7 @@ if (signupForm) {
     const usuarioExistente = usuarios.find(user => user.usuario === usuario || user.email === email);
 
     if (usuarioExistente) {
-      alert("Esse usuÃ¡rio/e-mail jÃ¡ estÃ¡ cadastrado.");
+      alert("Esse usuário/e-mail já está cadastrado.");
       return;
     }
 

@@ -1,4 +1,4 @@
-﻿
+﻿﻿
 
 const openMenu = document.getElementById("openMenu");
 const closeMenu = document.getElementById("closeMenu");

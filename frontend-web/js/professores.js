@@ -1,4 +1,4 @@
-﻿
+﻿﻿
 
 const openMenu = document.getElementById("openMenu");
 const closeMenu = document.getElementById("closeMenu");
@@ -37,7 +37,7 @@ if (formProfessor) {
 
     const professores = JSON.parse(localStorage.getItem("professores")) || [];
     if (professores.some(prof => prof.email === email)) {
-      alert("Professor jÃ¡ cadastrado com este e-mail.");
+      alert("Professor já cadastrado com este e-mail.");
       return;
     }
 

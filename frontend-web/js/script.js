@@ -1,4 +1,4 @@
-﻿const form = document.getElementById("loginForm");
+﻿﻿const form = document.getElementById("loginForm");
 const usuarioInput = document.getElementById("usuario");
 const senhaInput = document.getElementById("senha");
 
@@ -9,7 +9,7 @@ form.addEventListener("submit", function(event) {
     const senha = senhaInput.value.trim();
 
     if (!usuario || !senha) {
-        alert("Preencha usuÃ¡rio e senha.");
+        alert("Preencha usuário e senha.");
         return;
     }
 
@@ -41,7 +41,7 @@ form.addEventListener("submit", function(event) {
             window.location.href = "aluno-dashboard.html";
         }
     } else {
-        alert("UsuÃ¡rio ou senha invÃ¡lidos.");
+        alert("Usuário ou senha inválidos.");
     }
 });
 

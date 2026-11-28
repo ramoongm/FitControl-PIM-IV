@@ -1,4 +1,4 @@
-﻿
+﻿﻿
 
 const openMenu = document.getElementById("openMenu");
 const closeMenu = document.getElementById("closeMenu");
@@ -25,7 +25,7 @@ function carregarSelects() {
 function carregarMatriculas() {
   const matriculas = JSON.parse(localStorage.getItem("matriculas")) || [];
   if (matriculas.length === 0) {
-    listaMatriculas.innerHTML = `<tr><td colspan="5">Nenhuma matrÃƒÂ­cula cadastrada.</td></tr>`;
+    listaMatriculas.innerHTML = `<tr><td colspan="5">Nenhuma matrícula cadastrada.</td></tr>`;
     return;
   }
 
@@ -34,7 +34,7 @@ function carregarMatriculas() {
     return `
       <tr>
         <td>${nomeAlunoPorId(matricula.idAluno)}</td>
-        <td>${plano?.nome || "Plano nÃƒÂ£o encontrado"}</td>
+        <td>${plano?.nome || "Plano não encontrado"}</td>
         <td>${formatarDataBR(matricula.dataInicio)}</td>
         <td>${formatarDataBR(matricula.dataFim)}</td>
         <td class="${matricula.status === "Ativa" ? "active" : "inactive"}">${matricula.status}</td>
@@ -74,7 +74,7 @@ if (formMatricula) {
         return;
       }
 
-      alert("MatrÃ­cula cadastrada com sucesso!");
+      alert("Matrícula cadastrada com sucesso!");
       formMatricula.reset();
       carregarMatriculas();
     } catch (error) {

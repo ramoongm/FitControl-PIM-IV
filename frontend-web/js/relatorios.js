@@ -1,4 +1,4 @@
-﻿// ðŸ”’ trava de acesso (ADMIN)
+﻿﻿// ðŸ”’ trava de acesso (ADMIN)
 
 
 const openMenu = document.getElementById("openMenu");
@@ -26,7 +26,7 @@ if (matriculasCtx) {
       labels: ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun"],
 
       datasets: [{
-        label: "MatrÃ­culas",
+        label: "Matrículas",
         data: [180, 195, 210, 225, 248, 265],
 
         borderWidth: 3,

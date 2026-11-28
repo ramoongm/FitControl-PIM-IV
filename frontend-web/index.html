@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+﻿﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -14,7 +14,7 @@
             <h1>Login FitControl</h1>
 
             <div class="input-box">
-                <input placeholder="UsuÃ¡rio" type="text" id="usuario" required>
+                <input placeholder="Usuário" type="text" id="usuario" required>
                 <i class="bx bxs-user"></i>
             </div>
 
@@ -36,7 +36,7 @@
             <button type="submit" class="login">Entrar</button>
 
             <div class="register-link">
-                <p>NÃ£o tem uma conta? <a href="./signup.html">Cadastre-se</a></p>
+                <p>Não tem uma conta? <a href="./signup.html">Cadastre-se</a></p>
             </div>
         </form>
     </main>
@@ -58,13 +58,13 @@
 </html>
 
 
-matrÃ­culas.html:
+matrículas.html:
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MatrÃ­culas - FitControl</title>
+  <title>Matrículas - FitControl</title>
   <link rel="stylesheet" href="css/dashboard.css">
   <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
@@ -84,11 +84,11 @@ matrÃ­culas.html:
       <a href="alunos.html"><i class='bx bxs-user'></i> Alunos</a>
       <a href="professores.html"><i class='bx bxs-id-card'></i> Professores</a>
       <a href="planos.html"><i class='bx bxs-wallet'></i> Planos</a>
-      <a href="matriculas.html" class="active-link"><i class='bx bxs-user-check'></i> MatrÃ­culas</a>
+      <a href="matriculas.html" class="active-link"><i class='bx bxs-user-check'></i> Matrículas</a>
       <a href="pagamentos.html"><i class='bx bxs-credit-card'></i> Pagamentos</a>
-      <a href="presenca.html"><i class='bx bxs-calendar'></i> PresenÃ§a</a>
+      <a href="presenca.html"><i class='bx bxs-calendar'></i> Presença</a>
       <a href="treinos.html" ><i class='bx bx-dumbbell'></i><span>Treinos</span></a>
-      <a href="relatorios.html"><i class='bx bxs-bar-chart-alt-2'></i> RelatÃ³rios</a>
+      <a href="relatorios.html"><i class='bx bxs-bar-chart-alt-2'></i> Relatórios</a>
      
     </nav>
   </aside>
@@ -97,15 +97,15 @@ matrÃ­culas.html:
     <header class="header">
       <div class="header-left">
         <button class="menu-btn" id="openMenu"><i class='bx bx-menu'></i></button>
-        <h1>MatrÃ­culas</h1>
+        <h1>Matrículas</h1>
       </div>
       <div class="user" id="userMenu">
         <i class='bx bxs-user-circle'></i><span id="nomeUsuario">Admin</span><i class='bx bx-chevron-down'></i>
-        <div class="dropdown" id="dropdownMenu"><button id="trocarUsuario">Trocar usuÃ¡rio</button><button id="logout">Sair</button></div>
+        <div class="dropdown" id="dropdownMenu"><button id="trocarUsuario">Trocar usuário</button><button id="logout">Sair</button></div>
       </div>
     </header>
     <section class="table-section">
-      <h2>Nova MatrÃ­cula</h2>
+      <h2>Nova Matrícula</h2>
       <form id="formMatricula" class="form-aluno">
         <div class="form-grid">
           <select id="alunoMatricula" required><option value="">Selecione o aluno</option></select>
@@ -115,15 +115,15 @@ matrÃ­culas.html:
                <option value="Semestral">Semestral</option>
                <option value="Anual">Anual</option>
           </select>
-          <input type="date" id="dataInicio" title="Data de inÃ­cio" required>
+          <input type="date" id="dataInicio" title="Data de início" required>
           <input type="date" id="dataFim" title="Data de fim" required>
           <select id="statusMatricula" required><option value="Ativa">Ativa</option><option value="Encerrada">Encerrada</option><option value="Cancelada">Cancelada</option></select>
         </div>
-        <button type="submit" class="btn-submit">Cadastrar MatrÃ­cula</button>
+        <button type="submit" class="btn-submit">Cadastrar Matrícula</button>
       </form>
     </section>
     <section class="table-section" style="margin-top:20px;">
-      <h2>MatrÃ­culas Cadastradas</h2><div class="table-wrapper"><table><thead><tr><th>Aluno</th><th>Plano</th><th>InÃ­cio</th><th>Fim</th><th>Status</th></tr></thead><tbody id="listaMatriculas"></tbody></table></div>
+      <h2>Matrículas Cadastradas</h2><div class="table-wrapper"><table><thead><tr><th>Aluno</th><th>Plano</th><th>Início</th><th>Fim</th><th>Status</th></tr></thead><tbody id="listaMatriculas"></tbody></table></div>
     </section>
   </main>
 
